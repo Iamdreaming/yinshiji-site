@@ -1487,7 +1487,7 @@ export const guideArticles: GeoGuideArticle[] = [
       {
         heading: 'How Jieyang became the stainless steel tableware capital',
         paragraphs: [
-          'Jieyang\u2019s role in stainless steel hardware dates back decades. Located in eastern Guangdong near the coast, the city developed a dense ecosystem of metalworking: raw-material stockists, forging and stamping shops, polishing and plating workshops, and packaging suppliers all within short distances of each other. According to trade data from the Observatory of Economic Complexity (OEC, 2024), China exported $22.6 billion in tools and cutlery annually, with a significant share originating from the Jieyang cluster. The World Stainless Association (WorldStainless, 2026) reports that China now accounts for more than 62% of global stainless steel production, much of which passes through industrial hubs like Jieyang on its way to becoming finished tableware.',
+          'Jieyang\u2019s role in stainless steel hardware dates back decades. Located in eastern Guangdong near the coast, the city developed a dense ecosystem of metalworking: raw-material stockists, forging and stamping shops, polishing and plating workshops, and packaging suppliers all within short distances of each other. According to trade data from the Observatory of Economic Complexity (OEC, 2024), China exported $22.6 billion in tools and cutlery annually, with a significant share originating from the Jieyang cluster. The World Stainless Association (WorldStainless, 2026) reports that China accounted for about 63.7% of global stainless steel production in 2025, much of which passes through industrial hubs like Jieyang on its way to becoming finished tableware.',
           'This density is what economists call an industrial cluster. For tableware, the practical effect is that a brand can walk a prototype from a forging workshop to a polishing house in a single morning. Feedback cycles are measured in days, not weeks.',
           'The region does not just produce for the domestic market. A large share of Jieyang-made stainless steel cutlery is exported to Europe, North America, Southeast Asia and the Middle East. That global exposure means local workshops are familiar with international finish standards, packaging requirements and food-contact regulations. Data from DataIntelo (2025) places the global stainless steel tableware and kitchenware market at $28.4 billion in 2025, projected to reach $46.2 billion by 2034, with China as both the largest producer and a fast-growing consumer market.',
         ],
@@ -1576,7 +1576,7 @@ export const guideArticles: GeoGuideArticle[] = [
       { href: '/products', label: 'Browse Products' }
     ],
 
-    lastUpdated: '2026-08-31',
+    lastUpdated: '2026-11-29',
     expertQuotes: [
       {
         quote: 'Jieyang City, being named as the "Chinese Hardware Products Base City" on August 2005, is one of the biggest stainless steel hardware producing bases and materials distributing center.',
@@ -1586,9 +1586,14 @@ export const guideArticles: GeoGuideArticle[] = [
     ],
     statistics: [
       {
-        claim: 'China produced 40.87 million tonnes of stainless steel in 2025, about 63.7% of the world total of 64.2 million tonnes.',
+        claim: 'Global stainless steel melt shop production was 64.2 million tonnes in 2025, up 2.1% from 2024; Asia produced 55.3 million tonnes, up 2.7%.',
         source: 'WorldStainless press release: "Stainless steel melt shop production increases by 2.1% in 2025"',
         url: 'https://worldstainless.org/media/press-releases/stainless-steel-melt-shop-production-increases-by-2-1-in-2025'
+      },
+      {
+        claim: 'China produced 40.87 million tonnes of stainless steel in 2025, about 63.7% of the world total of 64.2 million tonnes.',
+        source: 'Donghua Industry News citing WorldStainless 2025 melt shop figures: "Global Stainless Output Set a Record 64.2 Million Tonnes in 2025"',
+        url: 'https://www.dhuali.com/news/industry-news/global-stainless-output-set-a-record-64-2-million-tonnes.html'
       },
       {
         claim: 'Jieyang hosts roughly 5,000 stainless steel hardware enterprises, with more than 600 holding ISO9001/ISO9002 quality certification.',
