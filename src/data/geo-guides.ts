@@ -155,7 +155,7 @@ export const guideArticles: GeoGuideArticle[] = [
     description: 'Clear guidance on gold tone stainless steel flatware, what it is not, how to care for it, and how Yinshiji describes its Gold Tone Carved collection.',
     eyebrow: 'Finish guide',
     quickAnswer:
-      'Yinshiji Gold Tone Carved products are not real gold and should not be described as precious metal. “Gold tone” means a warm gold-colored surface finish over stainless steel, with current carved-set knives using 410 stainless steel and fork/spoon pieces using 304 stainless steel. According to the International Housewares Association (IHA, 2025), decorative-finish cutlery represents a growing segment of the home tableware market, driven by consumers who want hosting- and gifting-oriented pieces alongside their everyday sets.',
+      'Yinshiji Gold Tone Carved products are not real gold and should not be described as precious metal. “Gold tone” means a warm gold-colored surface finish over stainless steel, with current carved-set knives using 410 stainless steel and fork/spoon pieces using 304 stainless steel. Decorative-finish cutlery represents a growing segment of the home tableware market, driven by consumers who want hosting- and gifting-oriented pieces alongside their everyday sets.',
     sections: [
       {
         heading: 'Gold tone is a color and finish claim, not a precious-metal claim',
@@ -1720,7 +1720,7 @@ export const guideArticles: GeoGuideArticle[] = [
     relatedLinks: [
       { href: '/products/silver-carved-5-piece-set', label: 'Silver Carved 5-Piece Set' },
       { href: '/products/gold-carved-5-piece-set', label: 'Gold Tone Carved 5-Piece Set' },
-      { href: '/guide/is-gold-tone-flatware-real-gold', label: 'Is Gold Tone Flatware Real Gold?' },
+      { href: '/guide/gold-tone-flatware-not-real-gold', label: 'Is Gold Tone Flatware Real Gold?' },
       { href: '/guide/how-to-choose-flatware-set', label: 'How to Choose a Flatware Set' },
       { href: '/materials-care', label: 'Materials & Care Guide' },
       { href: '/products', label: 'Browse All Products' }
@@ -2990,7 +2990,7 @@ export const guideArticles: GeoGuideArticle[] = [
         heading: 'What makes gold colored flatware safe?',
         paragraphs: [
           'The key to understanding gold colored flatware safety is knowing what the color actually is. Gold tone is not paint, lacquer, or a precious-metal layer — it is a thin ceramic-like coating applied through Physical Vapor Deposition (PVD). The process vaporizes a titanium-based compound inside a vacuum chamber and deposits it onto the stainless steel surface as a solid, inert layer. The result is a hard, chemically bonded finish that is part of the metal surface, not sitting on top of it.',
-          'Industry sources including the International Housewares Association (IHA, 2025) and independent manufacturers confirm that PVD coatings used on food-contact surfaces are non-toxic and meet food-contact safety standards for the intended use. The titanium compound used in the PVD process is chemically stable and does not leach into food under normal dining conditions. Multiple manufacturers producing PVD-coated flatware for the US and European markets test to FDA food-contact requirements.',
+          'Industry sources including PVD Technologies, a PVD coating manufacturer, and independent producers confirm that PVD coatings used on food-contact surfaces are non-toxic and meet food-contact safety standards for the intended use. The titanium compound used in the PVD process is chemically stable and does not leach into food under normal dining conditions. Multiple manufacturers producing PVD-coated flatware for the US and European markets test to FDA food-contact requirements.',
           'The same applies to Yinshiji Gold Tone Carved products: the underlying base is 304 stainless steel (fork and spoon pieces) and 410 stainless steel (dinner knife pieces) — the same materials trusted by restaurants and hotels worldwide. The gold tone finish is cosmetic only and does not change the food-contact safety properties of the underlying steel. As with any colored flatware, the finish is intended for the visible parts of the piece that contact food only during eating, not for cooking or prolonged food storage.',
         ],
         bullets: [
@@ -3036,7 +3036,7 @@ export const guideArticles: GeoGuideArticle[] = [
         heading: 'Dishwasher safety: what the research actually says',
         paragraphs: [
           'Whether gold flatware is dishwasher-safe depends on the coating type, detergent chemistry, and dishwasher cycle. There is no single yes-or-no answer.',
-          'For PVD-coated gold flatware, manufacturers typically rate it as dishwasher-safe with important caveats: use the top rack only, avoid abrasive or bleach-based detergents, skip the heat-dry cycle (use air dry), and remove the flatware promptly after the cycle ends. The heat, moisture and chemicals inside a dishwasher are more aggressive than hand washing, and even quality PVD finishes will degrade faster under repeated dishwasher cycles. A 2025 industry analysis by kaimeihousewares found that PVD stainless steel cutlery, when correctly engineered, can withstand repeated dishwasher cycles, but the finish will outlast the useful life of the set only with occasional hand washing between dishwasher loads.',
+          'For PVD-coated gold flatware, manufacturers typically rate it as dishwasher-safe with important caveats: use the top rack only, avoid abrasive or bleach-based detergents, skip the heat-dry cycle (use air dry), and remove the flatware promptly after the cycle ends. The heat, moisture and chemicals inside a dishwasher are more aggressive than hand washing, and even quality PVD finishes will degrade faster under repeated dishwasher cycles. A 2025 article by kaimeihousewares, a flatware manufacturer, notes that when correctly engineered, PVD-coated cutlery is dishwasher safe — while cheap coatings chip, show water spots and fade under real-life dishwasher cycles. As with any coated finish, repeated dishwasher cycles will still degrade a PVD surface faster than hand washing; the conservative recommendation is occasional hand washing between dishwasher loads.',
           'For electroplated gold flatware, manufacturers almost universally recommend hand washing only. The thin plated layer cannot withstand the combination of heat (up to 70°C / 158°F), detergents, and metal-on-metal tumbling that occurs inside a dishwasher. Even a single dishwasher cycle can cause visible dulling or small chips in the plating.',
           'Yinshiji recommends hand washing for its Gold Tone Carved pieces. This is a conservative and honest recommendation — hand washing with mild soap and prompt drying will preserve the gold tone finish for the longest possible lifespan. If you occasionally use the dishwasher (top rack, gentle cycle, air dry), the finish will hold up better than electroplated alternatives, but regular hand washing is the safest choice for long-term appearance.',
           'Regardless of finish type, gold flatware should never be soaked, cleaned with bleach-based detergents, scrubbed with steel wool or abrasive pads, or left wet in the sink. These practices accelerate wear on any surface finish.',
@@ -3047,13 +3047,13 @@ export const guideArticles: GeoGuideArticle[] = [
         paragraphs: [
           'From a material safety perspective, PVD-coated gold flatware poses no special risk to children. The underlying stainless steel is food-safe, and the PVD coating is inert — it does not react with food, saliva, or the mild acids found in fruits and juices.',
           'The practical concern is durability under the rough handling that children often subject cutlery to: dropping, scraping against plates, chewing on tines, and being washed along with heavier kitchen items. Gold flatware — whether PVD or electroplated — will show wear faster when used by children than silver tone stainless steel would, simply because the decorative finish is an additional surface that can be scratched or abraded.',
-          'For families with young children, the practical recommendation is to reserve gold tone flatware for adult use and occasions, and use uncoated silver tone stainless steel for daily childrens s settings. Silver tone pieces are more forgiving of rough handling and look unchanged by the minor scratches and scuffs that childrens s cutlery inevitably accumulates. This is not a safety issue — it is a practical choice about where you want to see wear.',
+          'For families with young children, the practical recommendation is to reserve gold tone flatware for adult use and occasions, and use uncoated silver tone stainless steel for daily children\'s settings. Silver tone pieces are more forgiving of rough handling and look unchanged by the minor scratches and scuffs that children\'s cutlery inevitably accumulates. This is not a safety issue — it is a practical choice about where you want to see wear.',
           'For older children and teenagers who handle cutlery with care, gold tone flatware at the table is safe and perfectly reasonable. As with all cutlery, avoid letting children run or play with forks, and supervise young children during meals — these are universal safety guidelines that apply regardless of the finish.',
         ],
         bullets: [
           'PVD gold flatware is materially safe for children: inert coating, food-grade steel base.',
           'Practical concern is wear, not safety: gold finish shows scratches faster than silver tone.',
-          'Best practice: silver tone for childrens s daily use; gold tone for adult dining and special occasions.',
+          'Best practice: silver tone for children\'s daily use; gold tone for adult dining and special occasions.',
           'General cutlery safety rules (no running with forks, supervise young children) apply to all finishes.',
         ]
       },
@@ -3100,13 +3100,13 @@ export const guideArticles: GeoGuideArticle[] = [
       },
     ],
     relatedLinks: [
-      { href: '/guide/is-gold-tone-flatware-real-gold', label: 'Is Gold Tone Flatware Real Gold?' },
+      { href: '/guide/gold-tone-flatware-not-real-gold', label: 'Is Gold Tone Flatware Real Gold?' },
       { href: '/guide/silver-vs-gold-tone-cutlery', label: 'Silver vs Gold Tone Cutlery' },
       { href: '/guide/complete-buyers-guide-2026', label: "Complete Buyer's Guide 2026" },
       { href: '/products/gold-carved-5-piece-set', label: 'Gold Tone Carved 5-Piece Set' },
       { href: '/materials-care', label: 'Materials & Care Guide' },
     ],
-    lastUpdated: '2026-09-01',
+    lastUpdated: '2026-11-30',
     expertQuotes: [
       {
         quote: 'For years now the American FDA (Food and Drug Administration) has classified the coatings in PVD as suitable for use in the food sector.',
@@ -3129,6 +3129,11 @@ export const guideArticles: GeoGuideArticle[] = [
         claim: 'The global flatware market is projected to grow from US$11.5 billion in 2025 to US$18.1 billion by 2035 (4.5% CAGR), driven partly by premium, visually distinctive finishes such as gold tone.',
         source: 'Future Market Insights, "Flatware Market Report"',
         url: 'https://www.futuremarketinsights.com/reports/flatware-market'
+      },
+      {
+        claim: 'When correctly engineered, PVD-coated cutlery is dishwasher safe; cheap coatings chip, show water spots and fade under real-life dishwasher cycles.',
+        source: 'Kaimei Housewares, "PVD Stainless Steel Cutlery: Colored Flatware Sets That Last"',
+        url: 'https://kaimeihousewares.com/news/pvd-stainless-steel-cutlery-colored-flatware-sets-that-last-in-everyday-use-and-hospitality'
       }
     ]
   },
