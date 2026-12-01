@@ -2515,12 +2515,12 @@ export const guideArticles: GeoGuideArticle[] = [
       { href: '/guide/complete-buyers-guide-2026', label: "Complete Buyer's Guide 2026" },
       { href: '/materials-care', label: 'Materials & Care Guide' }
     ],
-    lastUpdated: '2026-09-02',
+    lastUpdated: '2026-12-01',
     expertQuotes: [
       {
-        quote: 'How we experience food is a multisensory experience ... [including] taste, feel, aroma, the feasting of our eyes.',
-        source: 'Charles Spence, Crossmodal Research Laboratory, University of Oxford',
-        url: 'https://www.psy.ox.ac.uk/news/cutlery-can-influence-food-taste'
+        quote: 'How we experience food is a multisensory experience involving taste, feel of the food in our mouths, aroma, and the feasting of our eyes.',
+        source: 'Vanessa Harrar & Charles Spence, Crossmodal Research Laboratory, University of Oxford; reported via ScienceDaily',
+        url: 'https://www.sciencedaily.com/releases/2013/06/130626113420.htm'
       }
     ],
     statistics: [
@@ -2535,9 +2535,9 @@ export const guideArticles: GeoGuideArticle[] = [
         url: 'https://www.futuremarketinsights.com/reports/flatware-market'
       },
       {
-        claim: 'A typical 5-piece flatware setting weighs about 325 g (11.5 oz); substantial per-piece weight is a reliable quality signal for gifting.',
-        source: 'Silver Superstore: Average Size of Flatware',
-        url: 'https://www.silversuperstore.com/faq/average-size-of-flatware.asp'
+        claim: "America's Test Kitchen measured five-piece place settings from 7¾ to 13¼ oz (about 220 to 375 g) across its 2022 flatware reviews; per-piece weight is a quality signal when comparing sets in the same price band.",
+        source: "America's Test Kitchen: The Best Flatware Sets (equipment review, 2022)",
+        url: 'https://www.americastestkitchen.com/equipment_reviews/2413-flatware-sets'
       }
     ]
   },
