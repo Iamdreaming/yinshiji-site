@@ -2266,7 +2266,7 @@ export const guideArticles: GeoGuideArticle[] = [
       { href: '/products/silver-carved-5-piece-set', label: 'Silver Carved 5-Piece Set' },
       { href: '/materials-care', label: 'Materials & Care Guide' }
     ],
-    lastUpdated: '2026-09-03',
+    lastUpdated: '2026-12-02',
     expertQuotes: [
       {
         quote: "\"18/10\" is claimed to indicate a better quality steel than \"18/8\", and is essentially the same as the 304 (1.4301) grade. In practice the \"10\" does not indicate an actual higher Ni content and is purely a marketing ploy.",
@@ -2274,9 +2274,9 @@ export const guideArticles: GeoGuideArticle[] = [
         url: 'https://bssa.org.uk/bssa_articles/cutlery-stainless-steel-grades'
       },
       {
-        quote: "How we experience food is a multisensory experience. Even before we put food into our mouths our brains have made a judgment about it, which affects our overall experience.",
-        source: 'Prof Charles Spence & Dr Vanessa Harrar, Crossmodal Research Lab, University of Oxford',
-        url: 'https://www.psy.ox.ac.uk/news/cutlery-can-influence-food-taste'
+        quote: "How we experience food is a multisensory experience involving taste, feel of the food in our mouths, aroma, and the feasting of our eyes. Even before we put food into our mouths our brains have made a judgment about it, which affects our overall experience.",
+        source: 'Prof Charles Spence & Dr Vanessa Harrar, Crossmodal Research Lab, University of Oxford (Flavour 2013, 2:21), reported via ScienceDaily',
+        url: 'https://www.sciencedaily.com/releases/2013/06/130626113420.htm'
       },
       {
         quote: "When there is sufficient exposure to oxygen, an invisible protective passive chromium-rich oxide film forms on the surface.",
@@ -2291,7 +2291,7 @@ export const guideArticles: GeoGuideArticle[] = [
         url: 'https://www.foodprotection.org/files/food-protection-trends/Oct-12-Schmidt.pdf'
       },
       {
-        claim: '18/0 (ferritic/430) stainless steel is attracted by a magnet like pure iron and carries nearer 17% chromium than the 18% its name suggests, giving it lower corrosion resistance than 18/8 or 18/10.',
+        claim: 'BSSA: the chromium content of 18/0 steel is optimistically said to be 18% but is nearer 17%; the ferritic grade (AISI 430) is attracted by a magnet like pure iron, unlike austenitic 18/8 and 18/10.',
         source: 'British Stainless Steel Association (BSSA), Cutlery Stainless Steel Grades',
         url: 'https://bssa.org.uk/bssa_articles/cutlery-stainless-steel-grades'
       },
