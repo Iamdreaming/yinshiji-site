@@ -94,7 +94,7 @@ export const guideArticles: GeoGuideArticle[] = [
       {
         heading: 'Care implications',
         paragraphs: [
-          'Most tableware problems come from how you clean it, not from the steel grade. Harsh scrubbers, standing water and abrasive cleaners cause more issues than the difference between 304 and 410. Gentle hand washing and prompt drying go a long way. According to WorldStainless (2026), over 62% of the world’s stainless steel is produced in China, with 304/304L being the dominant food-grade specification — meaning the 304 used in flatware is the same global standard used across the food industry worldwide.',
+          'Most tableware problems come from how you clean it, not from the steel grade. Harsh scrubbers, standing water and abrasive cleaners cause more issues than the difference between 304 and 410. Gentle hand washing and prompt drying go a long way. According to WorldStainless (2026), China produced about 63.7% of the world’s stainless steel in 2025, and BSSA describes \"18/8\" (AISI 304) as probably the most commonly used stainless steel — the grade used in most flatware forks and spoons.',
           'For gold tone finishes, avoid bleach, harsh detergents and abrasive tools. For wenge wood handle pieces, avoid soaking and do not use a dishwasher.'
         ]
       }
@@ -118,7 +118,7 @@ export const guideArticles: GeoGuideArticle[] = [
       { href: '/products/silver-carved-5-piece-set', label: 'Silver Carved 5-Piece Set' },
       { href: '/products/gold-carved-5-piece-set', label: 'Gold Tone Carved 5-Piece Set' }
     ],
-    lastUpdated: '2026-09-05',
+    lastUpdated: '2026-12-04',
     expertQuotes: [
       {
         quote: 'The best quality table knives are made in two pieces using a martensitic blade and an austenitic (18/8 or 18/10) handle, bonded together.',
@@ -4392,7 +4392,7 @@ export const guideArticlesZh: GeoGuideArticle[] = [
       { href: '/zh/guide/stainless-steel-flatware-rust-prevention', label: '不锈钢餐具生锈的原因与预防' },
       { href: '/zh/guide/18-10-vs-18-8-vs-18-0-flatware', label: '18/10、18/8、18/0 怎么分' }
     ],
-    lastUpdated: '2026-09-05',
+    lastUpdated: '2026-12-04',
     expertQuotes: [
       {
         quote: 'The best quality table knives are made in two pieces using a martensitic blade and an austenitic (18/8 or 18/10) handle, bonded together.',
