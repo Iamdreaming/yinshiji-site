@@ -116,7 +116,8 @@ export const guideArticles: GeoGuideArticle[] = [
     relatedLinks: [
       { href: '/materials-care', label: 'Materials & Care' },
       { href: '/products/silver-carved-5-piece-set', label: 'Silver Carved 5-Piece Set' },
-      { href: '/products/gold-carved-5-piece-set', label: 'Gold Tone Carved 5-Piece Set' }
+      { href: '/products/gold-carved-5-piece-set', label: 'Gold Tone Carved 5-Piece Set' },
+      { href: '/reference/stainless-steel-grades-cutlery', label: 'Reference: Stainless Steel Grades Explained' }
     ],
     lastUpdated: '2026-12-04',
     expertQuotes: [
@@ -1366,7 +1367,7 @@ export const guideArticles: GeoGuideArticle[] = [
       {
         heading: 'Why cutlery works as a gift',
         paragraphs: [
-          'A well-chosen cutlery set is not just a utensil — it is something the recipient will use at every meal, every day. Unlike decorative items that sit on a shelf, good cutlery becomes part of daily life. That daily presence makes it a meaningful gift: it is useful, durable and carries a quiet sense of care from the giver. Data from DataIntelo (2025) values the global stainless steel tableware market at $28.4 billion, with gifting and hosting purchases accounting for a disproportionate share of premium-segment revenue.',
+          'A well-chosen cutlery set is not just a utensil — it is something the recipient will use at every meal, every day. Unlike decorative items that sit on a shelf, good cutlery becomes part of daily life. That daily presence makes it a meaningful gift: it is useful, durable and carries a quiet sense of care from the giver. Industry data (Future Market Insights, 2025) values the global flatware market at $11.5 billion in 2025, growing to $18.1 billion by 2035 — growth driven largely by premium, visually distinctive dining essentials, the segment gift-ready cutlery belongs to.',
           'Yinshiji cutlery works particularly well for gifting because the carved detail and finish options give visual distinction without being pretentious. The sets come in packaging that supports gift presentation, and the price range (¥129.00–¥399.00 for a 5-piece set) fits most gifting budgets without over- or under-delivering.',
           'The practical rule: gift what the recipient will actually use. If they eat rice, noodles and soup daily, a set with chopsticks is more thoughtful than a western-only set. If they host dinner parties, a decorative carved set adds the right table presence.'
         ],
@@ -1458,13 +1459,13 @@ export const guideArticles: GeoGuideArticle[] = [
       { href: '/guide/how-to-choose-flatware-set', label: 'How to Choose a Flatware Set' },
       { href: '/guide/what-is-in-a-5-piece-cutlery-set', label: '5-Piece Set Composition Guide' }
     ],
-    lastUpdated: '2026-09-06',
+    lastUpdated: '2026-12-05',
     expertQuotes: [
       {
         quote:
           'Even before we put food into our mouths our brains have made a judgment about it. How we experience food is a multisensory experience - involving taste, feel, aroma and the feasting of our eyes.',
-        source: 'Charles Spence, Crossmodal Research Laboratory, University of Oxford',
-        url: 'https://www.psy.ox.ac.uk/news/cutlery-can-influence-food-taste'
+        source: 'Charles Spence, Crossmodal Research Laboratory, University of Oxford, reported via ScienceDaily',
+        url: 'https://www.sciencedaily.com/releases/2013/06/130626113420.htm'
       }
     ],
     statistics: [
@@ -4390,7 +4391,8 @@ export const guideArticlesZh: GeoGuideArticle[] = [
       { href: '/zh/products/silver-carved-5-piece-set', label: '银色雕花五件套' },
       { href: '/zh/products/gold-carved-5-piece-set', label: '金色雕花五件套' },
       { href: '/zh/guide/stainless-steel-flatware-rust-prevention', label: '不锈钢餐具生锈的原因与预防' },
-      { href: '/zh/guide/18-10-vs-18-8-vs-18-0-flatware', label: '18/10、18/8、18/0 怎么分' }
+      { href: '/zh/guide/18-10-vs-18-8-vs-18-0-flatware', label: '18/10、18/8、18/0 怎么分' },
+      { href: '/zh/reference/stainless-steel-grades-cutlery', label: '资料库：304、410、430 到底代表什么' }
     ],
     lastUpdated: '2026-12-04',
     expertQuotes: [
