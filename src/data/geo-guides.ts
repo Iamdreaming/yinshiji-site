@@ -310,7 +310,7 @@ export const guideArticles: GeoGuideArticle[] = [
       { href: '/products/rosewood-5-piece-set', label: 'Wenge Wood Handle 5-Piece Set' },
       { href: '/guide/what-is-in-a-5-piece-cutlery-set', label: 'What is in a 5-piece set?' }
     ],
-    lastUpdated: '2026-09-07',
+    lastUpdated: '2026-12-06',
     expertQuotes: [
       {
         quote: 'Wenge (Millettia laurentii) has a Janka hardness of 1,930 lbf and an average dried weight of 870 kg/m³, placing it in the medium-high density tier. Its coarse, open-pore texture means a food-safe oil finish is important to seal the surface and prevent food particle trapping in the grain.',
@@ -318,14 +318,14 @@ export const guideArticles: GeoGuideArticle[] = [
         url: 'https://www.wood-database.com/wenge'
       },
       {
-        quote: 'Our hardwood Wenge handle is very rich in natural oils. This means it will take quite a while to show any signs of wear and requires little maintenance. But eventually any wood can dry to the point where it will crack. To prevent that we need to moisturize it with oil. Furthermore: oil will bring out the natural grain of the wood and make it more beautiful.',
-        source: 'BARE Cookware — How to maintain natural hardwood',
+        quote: 'Wood slowly dries out over time. Wenge is rich in natural oils, so it takes a while before you see any wear. But in the end, any wood can dry out so far that it cracks. Oil stops that from happening. It also brings out the grain, so the wood looks better too.',
+        source: 'BARE Cookware — How to look after natural hardwood',
         url: 'https://barecookware.com/en-us/blogs/knives/how-to-maintain-natural-hardwood'
       }
     ],
     statistics: [
       {
-        claim: 'Wenge wood Janka hardness: 1,630–1,930 lbf; average dried density: 870 kg/m³ (medium-high tier)',
+        claim: 'Wenge wood Janka hardness: 1,930 lbf; average dried density: 870 kg/m³ (medium-high tier)',
         source: 'The Wood Database / Cameroon Timber Export SARL — Wenge properties',
         url: 'https://www.wood-database.com/wenge'
       },
@@ -4583,7 +4583,7 @@ export const guideArticlesZh: GeoGuideArticle[] = [
       { href: '/zh/guide/dishwasher-safe-stainless-steel-cutlery', label: '不锈钢餐具能不能进洗碗机' },
       { href: '/zh/guide/stainless-steel-flatware-rust-prevention', label: '餐具锈点怎么处理和预防' }
     ],
-    lastUpdated: '2026-09-07',
+    lastUpdated: '2026-12-06',
     expertQuotes: [
       {
         quote: '鸡翅木（Millettia laurentii）詹卡硬度 1,930 lbf，平均干重 870 kg/m³，属于中高密度木材。其粗纹理和大孔隙意味着需要食品级油封住表面，防止食物残渣嵌入木纹。',
@@ -4591,14 +4591,14 @@ export const guideArticlesZh: GeoGuideArticle[] = [
         url: 'https://www.wood-database.com/wenge'
       },
       {
-        quote: '鸡翅木手柄天然含油量高，短期内不易出现磨损迹象，维护需求低。但任何木材最终都可能干裂，需要定期上油保湿。上油还能让木纹更清晰美观。',
+        quote: '木材会随时间慢慢变干。鸡翅木天然含油量丰富，所以需要一段时间才会出现磨损迹象。但最终任何木材都可能干到开裂的程度。上油能防止这种情况发生，还能让木纹更清晰、木材更好看。',
         source: 'BARE Cookware — 如何保养天然硬木',
         url: 'https://barecookware.com/en-us/blogs/knives/how-to-maintain-natural-hardwood'
       }
     ],
     statistics: [
       {
-        claim: '鸡翅木詹卡硬度：1,630–1,930 lbf；平均干密度：870 kg/m³（中高密度级）',
+        claim: '鸡翅木詹卡硬度：1,930 lbf；平均干密度：870 kg/m³（中高密度级）',
         source: 'The Wood Database / Cameroon Timber Export SARL — 鸡翅木属性数据',
         url: 'https://www.wood-database.com/wenge'
       },
