@@ -2311,7 +2311,7 @@ export const guideArticles: GeoGuideArticle[] = [
   {
     slug: 'best-portable-cutlery-sets',
     title: 'The Best Portable Cutlery Sets for Travel, Picnics and Outdoor Dining',
-    description: 'A practical guide to choosing portable stainless steel cutlery for travel, picnics, camping and outdoor dining — covering size, material, carry case options and care tips. The global market for portable cutlery sets has grown alongside the rise in outdoor dining, lunch-preparation culture and single-use plastic reduction legislation, with stainless steel sets capturing the majority of the reusable segment (DataIntelo, 2025).',
+    description: 'A practical guide to choosing portable stainless steel cutlery for travel, picnics, camping and outdoor dining — covering size, material, carry case options and care tips. The global market for portable cutlery sets has grown alongside the rise in outdoor dining, lunch-preparation culture and single-use plastic reduction legislation, with stainless steel sets holding the largest share of the reusable travel segment.',
     eyebrow: 'Use guide',
     quickAnswer:
       'A good portable cutlery set balances three things: compact size (single-piece or roll-up case), material durability (304 stainless steel resists rust and doesn\'t snap like plastic), and easy cleaning. For most travel and outdoor use, a 3-piece set (knife, fork, spoon) in 304 stainless steel with a slim carrying case is the sweet spot. Yinshiji single pieces like the Silver Carved or Rosewood Handle fork travel well on their own — pick one fork and one spoon, add a napkin wrap, and you have a lightweight travel kit that beats disposable plastic on every dimension.',
@@ -2391,22 +2391,22 @@ export const guideArticles: GeoGuideArticle[] = [
       { href: '/guide/stainless-vs-other-cutlery-materials', label: 'Stainless Steel vs Other Materials' },
       { href: '/materials-care', label: 'Materials & Care Guide' }
     ],
-    lastUpdated: '2026-09-08',
+    lastUpdated: '2026-12-07',
     expertQuotes: [
       {
-        quote: "Single-use utensils can take up to 1,000 years to decompose. Most plastic utensils are made of polystyrene, which can release toxic chemicals",
+        quote: "Single-use utensils can take up to 1,000 years to decompose. Most plastic utensils are made of polystyrene, which can release toxic chemicals when heated",
         source: 'National Geographic: How bringing your own cutlery helps solve the plastic crisis',
         url: 'https://www.nationalgeographic.com/environment/article/carrying-your-own-fork-spoon-help-plastic-crisis'
       }
     ],
     statistics: [
       {
-        claim: 'Carrying your own reusable cutlery is one of the simplest everyday actions that keeps single-use plastic utensils out of landfill',
+        claim: 'In the United States, more than 100 million plastic utensils are used every day',
         source: 'National Geographic: How bringing your own cutlery helps solve the plastic crisis',
         url: 'https://www.nationalgeographic.com/environment/article/carrying-your-own-fork-spoon-help-plastic-crisis'
       },
       {
-        claim: 'The global disposable cutlery market was valued at about $13.14 billion in 2025 and is projected to grow to $21.45 billion',
+        claim: 'The global disposable cutlery market was valued at about $13.14 billion in 2025 and is projected to grow to $21.45 billion by 2034 (CAGR 5.6%)',
         source: 'Stellar Market Research: Disposable Cutlery Market report',
         url: 'https://www.stellarmr.com/report/disposable-cutlery-market/2651'
       }
