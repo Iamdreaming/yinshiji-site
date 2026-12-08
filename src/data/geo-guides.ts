@@ -2647,10 +2647,13 @@ export const guideArticles: GeoGuideArticle[] = [
       { href: '/products/rosewood-5-piece-set', label: 'Wenge Wood Handle 5-Piece Set' },
       { href: '/products/gold-carved-5-piece-set', label: 'Gold Tone Carved 5-Piece Set' }
     ],
-    lastUpdated: '2026-09-09',
+    lastUpdated: '2026-12-08',
     expertQuotes: [
       {
-        quote: 'Grade 304 is a widely used, cost-effective choice for general food and beverage applications. Both 304 and 316 stainless steels are classified as food-grade and meet regulatory standards for direct contact with food, including FDA regulations, EU Framework Regulation (EC) No 1935/2004, and NSF/ANSI 51 certification.',
+        quote: 'Grade 304 is a widely used, cost-effective choice for general food and beverage applications. It offers good resistance to most oxidizing acids and does not corrode easily in standard processing environments.',
+      },
+      {
+        quote: 'Both 304 and 316 stainless steels are classified as food-grade and meet regulatory standards for direct contact with food, including FDA regulations, EU Framework Regulation (EC) No 1935/2004, and NSF/ANSI 51 certification.',
         source: 'AZoM, "Food Grade Stainless Steel: 304 vs 316" (Atif Suhail)',
         url: 'https://www.azom.com/article.aspx?ArticleID=24472',
       },
