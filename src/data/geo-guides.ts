@@ -423,8 +423,8 @@ export const guideArticles: GeoGuideArticle[] = [
         url: 'https://www.barenthal.com/blogs/blog/how-many-pieces-of-silverware-do-you-need'
       },
       {
-        quote: 'The properties of the tableware can affect people\'s perception of food samples. The weight, size, shape, and colour of cutlery all influence how food is perceived — heavier flatware creates a better dining experience.',
-        source: 'Harrar & Spence, Flavour (Springer Nature), "The taste of cutlery" (2013), 152k accesses, 107 citations',
+        quote: 'Recent evidence has shown that changing the plateware can affect the perceived taste and flavour of food, but very little is known about visual and proprioceptive influences of cutlery on the response of consumers to the food sampled from it.',
+        source: 'Harrar & Spence, Flavour (Springer Nature), "The taste of cutlery" (2013), 154k accesses, 113 citations',
         url: 'https://link.springer.com/article/10.1186/2044-7248-2-21'
       }
     ],
@@ -4698,8 +4698,8 @@ export const guideArticlesZh: GeoGuideArticle[] = [
         url: 'https://www.barenthal.com/blogs/blog/how-many-pieces-of-silverware-do-you-need'
       },
       {
-        quote: 'The properties of the tableware can affect people\'s perception of food samples. The weight, size, shape, and colour of cutlery all influence how food is perceived — heavier flatware creates a better dining experience.',
-        source: 'Harrar & Spence, Flavour (Springer Nature), "The taste of cutlery" (2013), 152k accesses, 107 citations',
+        quote: 'Recent evidence has shown that changing the plateware can affect the perceived taste and flavour of food, but very little is known about visual and proprioceptive influences of cutlery on the response of consumers to the food sampled from it.',
+        source: 'Harrar & Spence, Flavour (Springer Nature), "The taste of cutlery" (2013), 154k accesses, 113 citations',
         url: 'https://link.springer.com/article/10.1186/2044-7248-2-21'
       }
     ],
