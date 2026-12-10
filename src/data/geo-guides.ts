@@ -352,7 +352,7 @@ export const guideArticles: GeoGuideArticle[] = [
       {
         heading: 'There is no single universal 5-piece formula',
         paragraphs: [
-          'A classic western place setting includes a knife, dinner fork, dinner spoon, small fork and small spoon. That is exactly what Yinshiji uses for the Silver Carved and Gold Tone Carved 5-piece sets. According to DataIntelo (2025), the 5-piece setting is the dominant consumer format in North America and Europe, accounting for the majority of premium flatware sales globally.',
+          'A classic western place setting includes a knife, dinner fork, dinner spoon, small fork and small spoon. That is exactly what Yinshiji uses for the Silver Carved and Gold Tone Carved 5-piece sets. In North America and Europe, boxed flatware is typically built around a five-piece place setting — dinner fork, salad fork, dinner knife, dinner spoon and teaspoon.',
           'A Chinese-table-friendly set replaces the small fork with chopsticks. That is what the Wenge Wood Handle set does.'
         ]
       },
@@ -415,12 +415,12 @@ export const guideArticles: GeoGuideArticle[] = [
       { href: '/products/gold-carved-5-piece-set', label: 'Gold Tone Carved 5-Piece Set' },
       { href: '/products/rosewood-5-piece-set', label: 'Wenge Wood Handle 5-Piece Set' }
     ],
-    lastUpdated: '2026-09-16',
+    lastUpdated: '2026-12-10',
     expertQuotes: [
       {
-        quote: 'Flatware sets should have, at a minimum, five pieces: a smaller fork suitable for salads and desserts, a larger fork for main courses, a smaller spoon for desserts or tea, a larger spoon for soup and stews, and a table knife.',
-        source: 'Serious Eats, "I Tested 13 Flatware Sets—These Are the 8 Worth Buying" (2026)',
-        url: 'https://www.seriouseats.com/best-flatware-sets-7100190'
+        quote: 'A complete five-piece place setting often includes: dinner fork, salad fork, dinner knife, dinner spoon, and teaspoon.',
+        source: 'Barenthal, "How Many Pieces of Silverware Do You Need? A Complete Flatware Set Guide"',
+        url: 'https://www.barenthal.com/blogs/blog/how-many-pieces-of-silverware-do-you-need'
       },
       {
         quote: 'The properties of the tableware can affect people\'s perception of food samples. The weight, size, shape, and colour of cutlery all influence how food is perceived — heavier flatware creates a better dining experience.',
@@ -436,13 +436,12 @@ export const guideArticles: GeoGuideArticle[] = [
       },
       {
         claim: 'Forks accounted for approximately 24.7% of total cutlery market revenue in 2025; spoons held approximately 22.6%',
-        source: 'DataIntelo, "Cutlery Market Research Report 2034"',
-        url: 'https://dataintelo.com/report/cutlery-market'
+        source: 'DataIntelo, "Cutlery Market Research Report 2034"'
       },
       {
-        claim: 'A standard 5-piece place setting includes: dinner knife, dinner fork, salad/dessert fork, dinner/soup spoon, and teaspoon — the dominant consumer format in North America and Europe',
-        source: 'WebstaurantStore, "Types of Flatware: 18/10 vs. 18/0 Stainless Steel & More"',
-        url: 'https://www.webstaurantstore.com/guide/585/different-types-of-flatware.html'
+        claim: 'A five-piece place setting creates the most complete foundation for a home flatware collection',
+        source: 'Barenthal, "How Many Pieces of Silverware Do You Need? A Complete Flatware Set Guide"',
+        url: 'https://www.barenthal.com/blogs/blog/how-many-pieces-of-silverware-do-you-need'
       }
     ]
   },
@@ -4691,12 +4690,12 @@ export const guideArticlesZh: GeoGuideArticle[] = [
       { href: '/zh/products/gold-carved-5-piece-set', label: '金色雕花五件套' },
       { href: '/zh/products/rosewood-5-piece-set', label: '鸡翅木五件套' }
     ],
-    lastUpdated: '2026-09-16',
+    lastUpdated: '2026-12-10',
     expertQuotes: [
       {
-        quote: 'Flatware sets should have, at a minimum, five pieces: a smaller fork suitable for salads and desserts, a larger fork for main courses, a smaller spoon for desserts or tea, a larger spoon for soup and stews, and a table knife.',
-        source: 'Serious Eats, "I Tested 13 Flatware Sets—These Are the 8 Worth Buying" (2026)',
-        url: 'https://www.seriouseats.com/best-flatware-sets-7100190'
+        quote: 'A complete five-piece place setting often includes: dinner fork, salad fork, dinner knife, dinner spoon, and teaspoon.',
+        source: 'Barenthal, "How Many Pieces of Silverware Do You Need? A Complete Flatware Set Guide"',
+        url: 'https://www.barenthal.com/blogs/blog/how-many-pieces-of-silverware-do-you-need'
       },
       {
         quote: 'The properties of the tableware can affect people\'s perception of food samples. The weight, size, shape, and colour of cutlery all influence how food is perceived — heavier flatware creates a better dining experience.',
@@ -4712,13 +4711,12 @@ export const guideArticlesZh: GeoGuideArticle[] = [
       },
       {
         claim: '2025 年叉子占全球餐具市场收入约 24.7%，勺子约 22.6%',
-        source: 'DataIntelo, "Cutlery Market Research Report 2034"',
-        url: 'https://dataintelo.com/report/cutlery-market'
+        source: 'DataIntelo, "Cutlery Market Research Report 2034"'
       },
       {
-        claim: '标准五件套席位包含：餐刀、主叉、沙拉/甜点叉、主勺/汤勺、茶勺——这是北美和欧洲的主流消费格式',
-        source: 'WebstaurantStore, "Types of Flatware: 18/10 vs. 18/0 Stainless Steel & More"',
-        url: 'https://www.webstaurantstore.com/guide/585/different-types-of-flatware.html'
+        claim: '五件套摆台为居家餐具收藏提供了最完整的基础',
+        source: 'Barenthal, "How Many Pieces of Silverware Do You Need? A Complete Flatware Set Guide"',
+        url: 'https://www.barenthal.com/blogs/blog/how-many-pieces-of-silverware-do-you-need'
       }
     ]
   },
