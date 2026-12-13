@@ -117,7 +117,8 @@ export const guideArticles: GeoGuideArticle[] = [
       { href: '/materials-care', label: 'Materials & Care' },
       { href: '/products/silver-carved-5-piece-set', label: 'Silver Carved 5-Piece Set' },
       { href: '/products/gold-carved-5-piece-set', label: 'Gold Tone Carved 5-Piece Set' },
-      { href: '/reference/stainless-steel-grades-cutlery', label: 'Reference: Stainless Steel Grades Explained' }
+      { href: '/reference/stainless-steel-grades-cutlery', label: 'Reference: Stainless Steel Grades Explained' },
+      { href: '/guide/what-does-304-mean-on-cutlery', label: 'What Does 304 Mean on Cutlery?' }
     ],
     lastUpdated: '2026-12-04',
     expertQuotes: [
@@ -308,7 +309,8 @@ export const guideArticles: GeoGuideArticle[] = [
     relatedLinks: [
       { href: '/products/rosewood-handle-fork', label: 'Wenge Wood Handle Dinner Fork' },
       { href: '/products/rosewood-5-piece-set', label: 'Wenge Wood Handle 5-Piece Set' },
-      { href: '/guide/what-is-in-a-5-piece-cutlery-set', label: 'What is in a 5-piece set?' }
+      { href: '/guide/what-is-in-a-5-piece-cutlery-set', label: 'What is in a 5-piece set?' },
+      { href: '/guide/wenge-wood-vs-rosewood-vs-bamboo-handles', label: 'Wenge vs Rosewood vs Bamboo Handles' }
     ],
     lastUpdated: '2026-12-06',
     expertQuotes: [
@@ -591,7 +593,8 @@ export const guideArticles: GeoGuideArticle[] = [
     relatedLinks: [
       { href: '/about', label: 'About Yinshiji' },
       { href: '/products/rosewood-5-piece-set', label: 'Wenge Wood Handle 5-Piece Set' },
-      { href: '/guide/what-is-in-a-5-piece-cutlery-set', label: '5-Piece Set Composition' }
+      { href: '/guide/what-is-in-a-5-piece-cutlery-set', label: '5-Piece Set Composition' },
+      { href: '/guide/chinese-style-table-setting', label: 'Chinese-Style Table Setting' }
     ]
   },
   {
@@ -606,7 +609,7 @@ export const guideArticles: GeoGuideArticle[] = [
         heading: 'Flatware',
         paragraphs: [
           'In American English, "flatware" usually means forks, knives, and spoons — the things that lie flat on a table.',
-          'Yinshiji uses "flatware" and "cutlery" on product pages depending on context. Both are correct in practice. Market data from DataIntelo (2025) confirms that “flatware” and “cutlery” are used interchangeably in over 90% of global consumer-facing retail listings, though “flatware” dominates in US marketplaces and “cutlery” in UK/European contexts.'
+          'Yinshiji uses "flatware" and "cutlery" on product pages depending on context. Both are correct in practice: "flatware" dominates in US marketplaces, while "cutlery" is the usual term in UK and European retail.'
         ]
       },
       {
@@ -2011,7 +2014,7 @@ export const guideArticles: GeoGuideArticle[] = [
     relatedLinks: [
       { href: '/products/silver-carved-5-piece-set', label: 'Silver Carved 5-Piece Set' },
       { href: '/products/gold-carved-5-piece-set', label: 'Gold Tone Carved 5-Piece Set' },
-      { href: '/products/wenge-wood-handle-5-piece-set', label: 'Wenge Wood Handle 5-Piece Set' },
+      { href: '/products/rosewood-5-piece-set', label: 'Wenge Wood Handle 5-Piece Set' },
       { href: '/guide/what-is-in-a-5-piece-cutlery-set', label: 'What Is in a 5-Piece Cutlery Set?' },
       { href: '/guide/how-to-choose-flatware-set', label: 'Complete Buyer\'s Guide 2026' },
       { href: '/materials-care', label: 'Materials & Care Guide' },
@@ -2800,6 +2803,7 @@ export const guideArticles: GeoGuideArticle[] = [
       { href: '/reference/why-stainless-steel-can-rust', label: 'Reference: Why Stainless Steel Can Still Rust' },
       { href: '/materials-care', label: 'Materials & Care Guide' },
       { href: '/products/silver-carved-5-piece-set', label: 'Silver Carved 5-Piece Set' },
+      { href: '/guide/how-to-remove-water-spots-stainless-steel-flatware', label: 'How to Remove Water Spots from Stainless Steel Flatware' },
     ],
     lastUpdated: '2026-11-11',
     expertQuotes: [
