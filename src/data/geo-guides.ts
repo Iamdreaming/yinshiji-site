@@ -494,7 +494,8 @@ export const guideArticles: GeoGuideArticle[] = [
     relatedLinks: [
       { href: '/guide', label: 'Main Choosing Guide' },
       { href: '/products', label: 'Browse Products' },
-      { href: '/materials-care', label: 'Materials & Care' }
+      { href: '/materials-care', label: 'Materials & Care' },
+      { href: '/guide/best-flatware-everyday-use', label: 'Best Flatware for Everyday Use' }
     ],
     lastUpdated: '2026-10-01',
     expertQuotes: [
@@ -706,7 +707,8 @@ export const guideArticles: GeoGuideArticle[] = [
     ],
     relatedLinks: [
       { href: '/products/silver-carved-5-piece-set', label: 'Silver Carved 5-Piece Set' },
-      { href: '/guide/what-is-in-a-5-piece-cutlery-set', label: '5-Piece Set Composition' }
+      { href: '/guide/what-is-in-a-5-piece-cutlery-set', label: '5-Piece Set Composition' },
+      { href: '/guide/kid-friendly-cutlery-guide', label: 'Kid-Friendly Cutlery Guide for Parents' }
     ],
     lastUpdated: '2026-10-01',
     expertQuotes: [
@@ -1459,7 +1461,8 @@ export const guideArticles: GeoGuideArticle[] = [
       { href: '/products/rosewood-5-piece-set', label: 'Wenge Wood Handle 5-Piece Set' },
       { href: '/materials-care', label: 'Materials & Care Guide' },
       { href: '/guide/how-to-choose-flatware-set', label: 'How to Choose a Flatware Set' },
-      { href: '/guide/what-is-in-a-5-piece-cutlery-set', label: '5-Piece Set Composition Guide' }
+      { href: '/guide/what-is-in-a-5-piece-cutlery-set', label: '5-Piece Set Composition Guide' },
+      { href: '/guide/premium-cutlery-gift-sets', label: 'Premium Cutlery Gift Sets: What to Look For' }
     ],
     lastUpdated: '2026-12-05',
     expertQuotes: [
@@ -4123,7 +4126,8 @@ export const guideArticles: GeoGuideArticle[] = [
       { href: '/guide/dishwasher-safe-stainless-steel-cutlery', label: 'Dishwasher-Safe Stainless Steel Cutlery' },
       { href: '/guide/304-vs-410-stainless-steel-cutlery', label: '304 vs 410 Stainless Steel Cutlery' },
       { href: '/guide/18-10-vs-18-8-vs-18-0-flatware', label: '18/10 vs 18/8 vs 18/0 Flatware' },
-      { href: '/products/silver-carved-5-piece-set', label: 'Silver Carved 5-Piece Set' }
+      { href: '/products/silver-carved-5-piece-set', label: 'Silver Carved 5-Piece Set' },
+      { href: '/guide/cutlery-myths-debunked', label: 'Stainless Steel Cutlery Myths Debunked' }
     ],
     lastUpdated: '2026-11-28',
     expertQuotes: [
