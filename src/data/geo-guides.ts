@@ -4072,11 +4072,12 @@ export const guideArticles: GeoGuideArticle[] = [
       {
         heading: 'How to prevent rust on stainless steel flatware',
         paragraphs: [
-          'Prevention is simpler than most people expect. Three consistent habits will keep most flatware rust-free for years:'
+          'Prevention is simpler than most people expect. A few consistent habits will keep most flatware rust-free for years:'
         ],
         bullets: [
           'Rinse promptly after use: do not let food residue — especially salty, acidic or starchy leftovers — sit on flatware for hours. A quick rinse removes the corrosive agents before they can attack the chromium oxide layer.',
           'Dry immediately: whether you hand wash or use a dishwasher, remove flatware promptly and dry it with a soft cloth. Do not let it air-dry in a rack where water pools. This single habit prevents most mineral deposit and moisture-related rust.',
+          'Pack it dry: flatware carried in a bag, lunch case or picnic kit should be fully dry before it goes in — a sealed case that traps moisture is one of the easiest places for spots to form. See our guide to [portable cutlery sets](/guide/best-portable-cutlery-sets) for compact options and care on the go.',
           'Avoid chloride-heavy environments: use mild, chlorine-free detergent when possible. Do not soak flatware in bleach solutions. If you use a dishwasher, do not overload the flatware basket, and remove cutlery as soon as the cycle ends.',
           'Store separately from other metals: keep stainless steel flatware away from carbon steel, cast iron or non-stainless utensils in damp storage. A dry, ventilated cutlery tray is ideal.',
           'Skip steel wool and abrasive scrubbers: these can embed iron particles in the surface and scratch the protective oxide layer. Use a soft sponge or cloth instead.'
@@ -4127,7 +4128,8 @@ export const guideArticles: GeoGuideArticle[] = [
       { href: '/guide/304-vs-410-stainless-steel-cutlery', label: '304 vs 410 Stainless Steel Cutlery' },
       { href: '/guide/18-10-vs-18-8-vs-18-0-flatware', label: '18/10 vs 18/8 vs 18/0 Flatware' },
       { href: '/products/silver-carved-5-piece-set', label: 'Silver Carved 5-Piece Set' },
-      { href: '/guide/cutlery-myths-debunked', label: 'Stainless Steel Cutlery Myths Debunked' }
+      { href: '/guide/cutlery-myths-debunked', label: 'Stainless Steel Cutlery Myths Debunked' },
+      { href: '/guide/best-portable-cutlery-sets', label: 'Best Portable Cutlery Sets for Travel and Outdoor Dining' }
     ],
     lastUpdated: '2026-11-28',
     expertQuotes: [

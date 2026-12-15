@@ -10,6 +10,18 @@ export function getStaticPaths() {
 }
 
 const { article } = Astro.props;
+
+// Render inline markdown links ([label](/path)) in body copy as real anchors.
+// Text is escaped first so plain '<' / '&' stay literal.
+const renderInline = (text: string) =>
+  text
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/\[([^\]]+)\]\((\/[^)\s"]+)\)/g, '<a href="$2">$1</a>');
+
+const stripInlineLinks = (text: string) =>
+  text.replace(/\[([^\]]+)\]\((\/[^)\s"]+)\)/g, '$1');
 const site = Astro.site ?? new URL('https://tableorie.com');
 const pagePath = `/zh/guide/${article.slug}`;
 const pageUrl = new URL(pagePath, site).href;
@@ -59,7 +71,7 @@ const faqSchema = {
     name: item.question,
     acceptedAnswer: {
       '@type': 'Answer',
-      text: item.answer,
+      text: stripInlineLinks(item.answer),
     },
   })),
 };
@@ -112,16 +124,16 @@ const breadcrumbSchema = {
 
         <section class="statement-panel" style="margin-top:2rem;">
           <h2 style="font-size:1.35rem; margin-bottom:0.7rem;">快速答案</h2>
-          <p>{article.quickAnswer}</p>
+          <p set:html={renderInline(article.quickAnswer)} />
         </section>
 
         {article.sections.map((section) => (
           <section class="detail-section">
             <h2>{section.heading}</h2>
-            {section.paragraphs.map((paragraph) => <p>{paragraph}</p>)}
+            {section.paragraphs.map((paragraph) => <p set:html={renderInline(paragraph)} />)}
             {section.bullets && (
               <ul class="feature-list" style="margin-top:1rem;">
-                {section.bullets.map((bullet) => <li>{bullet}</li>)}
+                {section.bullets.map((bullet) => <li set:html={renderInline(bullet)} />)}
               </ul>
             )}
             {section.table && (
@@ -156,7 +168,7 @@ const breadcrumbSchema = {
             {article.faqs.map((item) => (
               <article class="faq-item">
                 <h3>{item.question}</h3>
-                <p>{item.answer}</p>
+                <p set:html={renderInline(item.answer)} />
               </article>
             ))}
           </div>
