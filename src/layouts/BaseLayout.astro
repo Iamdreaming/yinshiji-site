@@ -1144,7 +1144,7 @@ const languageLinks = [
               <a href={item.href}>{item.label}</a>
             ))}
           </nav>
-          {languageLinks.length > 0 && (
+          {languageLinks.length > 1 && (
             <nav class="language-switcher" aria-label={lang === 'zh-CN' ? '语言切换' : 'Language switcher'}>
               {languageLinks.map((link) => (
                 <a

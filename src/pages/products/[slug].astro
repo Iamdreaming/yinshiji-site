@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { products } from '../../data/products';
+import { productsZh } from '../../data/products.zh';
 
 export function getStaticPaths() {
   return products.map((p) => ({
@@ -117,9 +118,12 @@ const faqSchema = {
   })),
 };
 
+// 4 of 10 EN products (the 3-piece sets + 8-piece set) have no ZH page —
+// only emit the zh-CN alternate when the translation exists.
+const hasZhVersion = productsZh.some((item) => item.slug === product.slug);
 const alternateLinks = [
   { lang: 'en', href: `/products/${product.slug}` },
-  { lang: 'zh-CN', href: `/zh/products/${product.slug}` },
+  ...(hasZhVersion ? [{ lang: 'zh-CN', href: `/zh/products/${product.slug}` }] : []),
   { lang: 'x-default', href: `/products/${product.slug}` },
 ];
 ---

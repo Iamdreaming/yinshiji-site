@@ -1,6 +1,6 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import { guideArticles } from '../../data/geo-guides';
+import { guideArticles, guideArticlesZh } from '../../data/geo-guides';
 
 export function getStaticPaths() {
   return guideArticles.map((article) => ({
@@ -26,9 +26,13 @@ const site = Astro.site ?? new URL('https://tableorie.com');
 const pagePath = `/guide/${article.slug}`;
 const pageUrl = new URL(pagePath, site).href;
 
+// Only emit the zh-CN alternate when a Chinese version actually exists.
+// 19 of 35 EN guides are EN-only; a hreflang pointing at a 404 page hands
+// crawlers (and the language switcher) a dead URL.
+const hasZhVersion = guideArticlesZh.some((item) => item.slug === article.slug);
 const alternateLinks = [
   { lang: 'en', href: pagePath },
-  { lang: 'zh-CN', href: `/zh/guide/${article.slug}` },
+  ...(hasZhVersion ? [{ lang: 'zh-CN', href: `/zh/guide/${article.slug}` }] : []),
   { lang: 'x-default', href: pagePath },
 ];
 
