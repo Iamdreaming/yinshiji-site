@@ -530,23 +530,23 @@ export const guideArticles: GeoGuideArticle[] = [
     eyebrow: 'Design guide',
     quickAnswer:
       'Chinese-inspired flatware is not just western cutlery with a decorative label. For Yinshiji, it means restrained carved patterns, warm wenge wood handles, honest material descriptions, and set compositions that can fit Chinese daily meals as well as western-style place settings.',
-    lastUpdated: '2026-10-01',
+    lastUpdated: '2026-12-21',
     expertQuotes: [
       {
-        quote: 'Consumers prioritize material selection when evaluating contemporary Chinese-style furniture, with "redwood" and natural wood demanding the most intensive cognitive processing — suggesting that material honesty matters more than decorative excess.',
-        source: 'Cui, Xu & Dong, BioResources (NC State University), 2024',
+        quote: 'The findings show that in subjective evaluations, consumers prioritize material selection. Eye-tracking data reveals that "material," particularly "redwood," demands more intensive cognitive processing during the fixation stage.',
+        source: 'Cui, Xu & Dong, "Design Preferences for Contemporary Chinese-Style Wooden Furniture: Insights from Conjoint Analysis," BioResources 20(1), 164–189 (2025)',
         url: 'https://bioresources.cnr.ncsu.edu/resources/design-preferences-for-contemporary-chinese-style-wooden-furniture-insights-from-conjoint-analysi'
       },
       {
-        quote: 'Wenge is very durable with good termite resistance. Its Janka hardness of 1,930 lbf and density of 870 kg/m³ make it one of the harder and denser woods used in handle applications — stable, heavy in hand, and resistant to wear.',
-        source: 'The Wood Database (USDA Forest Products Laboratory data)',
+        quote: 'Rot Resistance: Very durable; good termite resistance.',
+        source: 'The Wood Database, Wenge (Millettia laurentii) — Rot Resistance field',
         url: 'https://www.wood-database.com/wenge'
       }
     ],
     statistics: [
       {
-        claim: 'Asia-Pacific accounted for 42.1% of global stainless steel tableware revenue in 2025 ($11.95 billion out of $28.4 billion total), driven by China\'s dominant production and consumption.',
-        source: 'DataIntelo, Stainless Steel Tableware and Kitchenware Market Report, 2025',
+        claim: 'Asia-Pacific is the largest regional market with 39.0% of global stainless steel tableware and kitchenware value in 2025; global spending was $34.5 billion in 2025 and is forecast to reach $54.09 billion by 2035 (4.6% CAGR). China exported $7.03 billion of stainless steel table, kitchen and household articles in 2025 — about 71% of the world total reported to UN Comtrade.',
+        source: 'DataIntelo, Stainless Steel Tableware and Kitchenware Market Report, 2025–2035',
         url: 'https://dataintelo.com/report/stainless-steel-tableware-and-kitchenware-market'
       },
       {
@@ -559,7 +559,7 @@ export const guideArticles: GeoGuideArticle[] = [
       {
         heading: 'Chinese-inspired does not have to mean ornate or exaggerated',
         paragraphs: [
-          'A modern Chinese-inspired table does not have to be ornate. Warm neutral surfaces, wood grain, metal detail and just enough pattern to create a sense of memory — that is the direction Yinshiji takes. Data from DataIntelo (2025) shows that the Asia-Pacific region accounts for more than 35% of global stainless steel tableware consumption, driven by changing dining habits and rising interest in both traditional and contemporary table settings.'
+          'A modern Chinese-inspired table does not have to be ornate. Warm neutral surfaces, wood grain, metal detail and just enough pattern to create a sense of memory — that is the direction Yinshiji takes. Data from DataIntelo (2025) puts Asia-Pacific at 39.0% of global stainless steel tableware and kitchenware value in 2025 — the largest regional share, driven by changing dining habits and rising interest in both traditional and contemporary table settings.'
         ]
       },
       {
@@ -4813,23 +4813,23 @@ export const guideArticlesZh: GeoGuideArticle[] = [
     eyebrow: '设计指南',
     quickAnswer:
       '中式灵感餐具不是给西式餐具贴一个中文标签。对银食记来说，它包括克制的雕花细节、鸡翅木手柄、真实材质描述，以及能适配中式日常饭菜的组成方式。',
-    lastUpdated: '2026-10-01',
+    lastUpdated: '2026-12-21',
     expertQuotes: [
       {
-        quote: '消费者在评估当代中式风格家具时，最优先关注材质选择——天然木材（如红木）在认知加工阶段获得最多注意力，说明材质诚实比装饰堆砌更重要。',
-        source: 'Cui, Xu & Dong, BioResources (北卡州立大学), 2024',
+        quote: '主观评价结果显示，消费者最优先关注材质选择。眼动数据显示，"材质"——尤其是"红木"——在注视阶段需要更多的认知加工。',
+        source: 'Cui, Xu & Dong, 《当代中式木质家具设计偏好：联合分析的启示》, BioResources 20(1), 164–189 (2025)',
         url: 'https://bioresources.cnr.ncsu.edu/resources/design-preferences-for-contemporary-chinese-style-wooden-furniture-insights-from-conjoint-analysi'
       },
       {
-        quote: '鸡翅木（Millettia laurentii）非常耐久，抗白蚁性能好。Janka 硬度 1,930 lbf，密度 870 kg/m³，是手柄应用中较硬较密的木材之一——手感沉稳，耐磨性好。',
-        source: 'The Wood Database (美国林产品实验室数据)',
+        quote: '耐腐性（Rot Resistance）：非常耐久；抗白蚁性能好。（原文：Very durable; good termite resistance.）',
+        source: 'The Wood Database, 鸡翅木（Millettia laurentii）— Rot Resistance 字段',
         url: 'https://www.wood-database.com/wenge'
       }
     ],
     statistics: [
       {
-        claim: '2025年亚太地区占全球不锈钢餐具收入的42.1%（$119.5亿 / 总计$284亿），中国是最大的生产国和消费国。',
-        source: 'DataIntelo, 不锈钢餐具及厨具市场报告, 2025',
+        claim: '亚太地区是最大的区域市场，2025年占全球不锈钢餐具及厨具市场价值的39.0%；2025年全球市场规模为345亿美元，预计2035年达到540.9亿美元（年复合增长率4.6%）。2025年中国出口不锈钢餐桌、厨房及家用制品约70.3亿美元，约占联合国商品贸易统计（UN Comtrade）世界总量的71%。',
+        source: 'DataIntelo, 不锈钢餐具及厨具市场报告, 2025–2035',
         url: 'https://dataintelo.com/report/stainless-steel-tableware-and-kitchenware-market'
       },
       {
