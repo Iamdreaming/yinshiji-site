@@ -710,15 +710,20 @@ export const guideArticles: GeoGuideArticle[] = [
       { href: '/guide/what-is-in-a-5-piece-cutlery-set', label: '5-Piece Set Composition' },
       { href: '/guide/kid-friendly-cutlery-guide', label: 'Kid-Friendly Cutlery Guide for Parents' }
     ],
-    lastUpdated: '2026-10-01',
+    lastUpdated: '2026-12-22',
     expertQuotes: [
       {
-        quote: 'A set of flatware typically contains five forks: dinner fork, fish fork, luncheon fork, salad or dessert fork, and seafood fork. The salad fork is approximately 6 inches long with flatter, slightly broader tines than a dinner fork.',
+        quote: 'A set of flatware typically contains five forks: Dinner Fork; Fish Fork; Luncheon Fork; Salad Fork or Dessert Fork; and Seafood Fork.',
         source: 'Etiquette Scholar — Forks Guide',
         url: 'https://www.etiquettescholar.com/dining_etiquette/table_setting/place_setting/flatware/forks.html'
       },
       {
-        quote: 'The table fork is the main fork, about 20 cm long. The dessert fork is about 14–15 cm long with three prongs. The fruit fork is smaller than the table fork, measuring approximately 17–18 cm.',
+        quote: 'The tines of salad forks are flatter and slightly broader than those of a dinner fork, and the utensil is approximately 6 inches long.',
+        source: 'Etiquette Scholar — Forks Guide (Salad Fork section)',
+        url: 'https://www.etiquettescholar.com/dining_etiquette/table_setting/place_setting/flatware/forks.html'
+      },
+      {
+        quote: 'table fork: this is the main fork, about 20 cm long. There can be two of them for changing dishes; dessert fork: about 14-15 centimetres long, it has three prongs and is somewhat smaller than the appetiser',
         source: 'Sambonet — How to Recognise Cutlery',
         url: 'https://www.sambonet.com/en-it/how-to-recognise-cutlery.html'
       }
@@ -730,9 +735,9 @@ export const guideArticles: GeoGuideArticle[] = [
         url: 'https://www.theinsightpartners.com/reports/stainless-steel-flatware-market'
       },
       {
-        claim: 'Dinner forks typically measure 7–8 inches (18–20 cm); salad forks approximately 6 inches (15 cm); dessert forks 6–7 inches (15–18 cm). There is no single universal standard — dimensions vary by manufacturer and region.',
-        source: 'The Restaurant Store — Salad Fork vs Dinner Fork',
-        url: 'https://www.therestaurantstore.com/salad-fork-vs-dinner-fork'
+        claim: 'Typical restaurant fork lengths: dinner fork 7–8 in (18–20 cm), salad fork 6–7 in (15–18 cm), dessert fork 6–7 in (15–18 cm), oyster fork 5–6 in (13–15 cm), serving fork 8 in or longer. Exact dimensions vary by manufacturer and flatware collection.',
+        source: 'Nishi Enterprise — "Dinner Fork vs. Salad Fork: What Is the Difference?"',
+        url: 'https://www.nishienterprise.com/blogs/learn-more-about-food/dinner-fork-vs-salad-fork-what-is-the-difference'
       }
     ]
   },
@@ -4988,15 +4993,20 @@ export const guideArticlesZh: GeoGuideArticle[] = [
       { href: '/zh/products/silver-carved-5-piece-set', label: '银色雕花五件套' },
       { href: '/zh/guide/what-is-in-a-5-piece-cutlery-set', label: '五件套组成说明' }
     ],
-    lastUpdated: '2026-10-01',
+    lastUpdated: '2026-12-22',
     expertQuotes: [
       {
-        quote: '一套餐具通常包含五种叉：主叉、鱼叉、午餐叉、沙拉/甜点叉和海鲜叉。沙拉叉约 6 英寸长，齿比主叉更平、略宽。',
+        quote: '一套餐具通常包含五种叉：主叉（Dinner Fork）、鱼叉（Fish Fork）、午餐叉（Luncheon Fork）、沙拉叉或甜点叉（Salad Fork or Dessert Fork）、海鲜叉（Seafood Fork）。',
         source: 'Etiquette Scholar — Forks Guide',
         url: 'https://www.etiquettescholar.com/dining_etiquette/table_setting/place_setting/flatware/forks.html'
       },
       {
-        quote: '主叉（table fork）是主要用叉，约 20 cm 长。甜点叉约 14–15 cm，三齿。水果叉比主叉小，约 17–18 cm。',
+        quote: '沙拉叉的叉齿比主叉更平、略宽，长度约 6 英寸。',
+        source: 'Etiquette Scholar — Forks Guide（Salad Fork 段）',
+        url: 'https://www.etiquettescholar.com/dining_etiquette/table_setting/place_setting/flatware/forks.html'
+      },
+      {
+        quote: '主叉：主要用叉，约 20 cm 长——可以备两把用于换菜；甜点叉：约 14–15 厘米长，三齿，比开胃菜叉略小。',
         source: 'Sambonet — How to Recognise Cutlery',
         url: 'https://www.sambonet.com/en-it/how-to-recognise-cutlery.html'
       }
@@ -5008,9 +5018,9 @@ export const guideArticlesZh: GeoGuideArticle[] = [
         url: 'https://www.theinsightpartners.com/reports/stainless-steel-flatware-market'
       },
       {
-        claim: '主叉通常 7–8 英寸（18–20 cm）；沙拉叉约 6 英寸（15 cm）；甜点叉 6–7 英寸（15–18 cm）。没有统一标准——尺寸因品牌和地区而异。',
-        source: 'The Restaurant Store — Salad Fork vs Dinner Fork',
-        url: 'https://www.therestaurantstore.com/salad-fork-vs-dinner-fork'
+        claim: '餐厅常见叉长：主叉 7–8 英寸（18–20 cm）、沙拉叉 6–7 英寸（15–18 cm）、甜点叉 6–7 英寸（15–18 cm）、生蚝叉 5–6 英寸（13–15 cm）、分餐叉通常 8 英寸或更长；具体尺寸因品牌和系列而异。',
+        source: 'Nishi Enterprise —《Dinner Fork vs. Salad Fork: What Is the Difference?》',
+        url: 'https://www.nishienterprise.com/blogs/learn-more-about-food/dinner-fork-vs-salad-fork-what-is-the-difference'
       }
     ]
   },
