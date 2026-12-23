@@ -643,7 +643,7 @@ export const guideArticles: GeoGuideArticle[] = [
       { href: '/products', label: 'Browse Products' },
       { href: '/guide/what-is-in-a-5-piece-cutlery-set', label: '5-Piece Set Composition' }
     ],
-    lastUpdated: '2026-10-01',
+    lastUpdated: '2026-12-23',
     expertQuotes: [
       {
         quote: 'Cutlery comes from the craft of the cutler — the knife-maker — and expanded over centuries of British usage to cover the whole place setting. Flatware comes from the silversmith\'s technical vocabulary, distinguishing flat eating implements from hollow serving vessels, and expanded into everyday American usage as a general term for eating implements.',
@@ -651,7 +651,12 @@ export const guideArticles: GeoGuideArticle[] = [
         url: 'https://www.cutlery.uk.com/blogs/blog/cutlery-vs-flatware'
       },
       {
-        quote: 'Originally, "flatware" meant not cutlery but dishes — "plates, dishes, saucers and the like, collectively." First recorded in the official catalogue for the Great Exhibition of 1851. By the end of the century "flatware" was being used — especially in the US — to mean "domestic cutlery."',
+        quote: 'Originally, "flatware" meant not cutlery but dishes—that is, "plates, dishes, saucers and the like, collectively," in the words of the Oxford English Dictionary.',
+        source: 'Grammarphobia Blog, citing Oxford English Dictionary',
+        url: 'https://grammarphobia.com/blog/2014/09/flatware.html'
+      },
+      {
+        quote: 'But by the end of the century "flatware" was being used—especially in the US—to mean "domestic cutlery," the OED says.',
         source: 'Grammarphobia Blog, citing Oxford English Dictionary',
         url: 'https://grammarphobia.com/blog/2014/09/flatware.html'
       }
@@ -663,8 +668,8 @@ export const guideArticles: GeoGuideArticle[] = [
         url: 'https://www.coherentmarketinsights.com/industry-reports/stainless-steel-flatware-market'
       },
       {
-        claim: 'Forks account for 24.7% of cutlery market revenue, spoons 22.6%; commercial segment holds 41.7% share',
-        source: 'DataIntelo, Cutlery Market Report',
+        claim: 'The global cutlery market was valued at USD 16.2 billion in 2025 and is projected to reach USD 24.68 billion by 2035 (CAGR 4.3%); stainless steel accounts for 65.0% of value.',
+        source: 'DataIntelo, Cutlery Market Report (revised December 2026)',
         url: 'https://dataintelo.com/report/cutlery-market'
       }
     ]
@@ -4927,7 +4932,7 @@ export const guideArticlesZh: GeoGuideArticle[] = [
       { href: '/zh/products', label: '查看产品' },
       { href: '/zh/guide/what-is-in-a-5-piece-cutlery-set', label: '五件套组成说明' }
     ],
-    lastUpdated: '2026-10-01',
+    lastUpdated: '2026-12-23',
     expertQuotes: [
       {
         quote: 'Cutlery 来自制刀匠（cutler）的工艺，经过几个世纪的英式用法扩展到涵盖整套餐具。Flatware 来自银匠的技术词汇，用于区分扁平餐具与空心器皿（hollowware），后来在美式英语中扩展为餐具的通用称呼。',
@@ -4935,7 +4940,12 @@ export const guideArticlesZh: GeoGuideArticle[] = [
         url: 'https://www.cutlery.uk.com/blogs/blog/cutlery-vs-flatware'
       },
       {
-        quote: 'Flatware 最初不是指餐具，而是指盘子、碟子等扁平器皿。最早记录于 1851 年伦敦世博会官方目录。到 19 世纪末，flatware 在美国开始被用来指"家用餐具"。',
+        quote: 'Flatware 最初不是指餐具，而是指盘子、碟子等扁平器皿——用《牛津英语词典》的话说，是 "plates, dishes, saucers and the like, collectively"。',
+        source: 'Grammarphobia Blog, 引用牛津英语词典（OED）',
+        url: 'https://grammarphobia.com/blog/2014/09/flatware.html'
+      },
+      {
+        quote: '到 19 世纪末，flatware 在美国开始被用来指"家用餐具"，《牛津英语词典》如此记载。',
         source: 'Grammarphobia Blog, 引用牛津英语词典（OED）',
         url: 'https://grammarphobia.com/blog/2014/09/flatware.html'
       }
@@ -4947,8 +4957,8 @@ export const guideArticlesZh: GeoGuideArticle[] = [
         url: 'https://www.coherentmarketinsights.com/industry-reports/stainless-steel-flatware-market'
       },
       {
-        claim: '叉子占餐具市场收入 24.7%，勺子占 22.6%；商业端占 41.7% 份额',
-        source: 'DataIntelo, 餐具市场报告',
+        claim: '全球餐具（cutlery）市场 2025 年规模 162 亿美元，预计 2035 年达 246.8 亿美元（年复合增长率 4.3%）；不锈钢占市场价值的 65.0%',
+        source: 'DataIntelo, 餐具市场报告（2026 年 12 月修订）',
         url: 'https://dataintelo.com/report/cutlery-market'
       }
     ]
