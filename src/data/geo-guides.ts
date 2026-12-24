@@ -157,7 +157,7 @@ export const guideArticles: GeoGuideArticle[] = [
     description: 'Clear guidance on gold tone stainless steel flatware, what it is not, how to care for it, and how Yinshiji describes its Gold Tone Carved collection.',
     eyebrow: 'Finish guide',
     quickAnswer:
-      'Yinshiji Gold Tone Carved products are not real gold and should not be described as precious metal. “Gold tone” means a warm gold-colored surface finish over stainless steel, with current carved-set knives using 410 stainless steel and fork/spoon pieces using 304 stainless steel. Decorative-finish cutlery represents a growing segment of the home tableware market, driven by consumers who want hosting- and gifting-oriented pieces alongside their everyday sets.',
+      'Yinshiji Gold Tone Carved products are not real gold and should not be described as precious metal. “Gold tone” means a warm gold-colored surface finish over stainless steel, with current carved-set knives using 410 stainless steel and fork/spoon pieces using 304 stainless steel.',
     sections: [
       {
         heading: 'Gold tone is a color and finish claim, not a precious-metal claim',
@@ -204,28 +204,28 @@ export const guideArticles: GeoGuideArticle[] = [
       { href: '/products/gold-carved-5-piece-set', label: 'Gold Tone Carved 5-Piece Set' },
       { href: '/materials-care', label: 'Materials & Care' }
     ],
-    lastUpdated: '2026-10-01',
+    lastUpdated: '2026-12-24',
     expertQuotes: [
       {
-        quote: 'PVD-coated flatware uses titanium nitride (TiN), a hard ceramic material that is biocompatible and non-toxic — making it 100% safe for food contact. The coating bonds at a molecular level, unlike electroplating which simply deposits a soft metal layer on top.',
-        source: 'GPA Coatings, TiN coating data sheet',
-        url: 'https://www.gpa-coatings.com/en/titanium-nitride-tin'
+        quote: 'Yes, PVD coated cutlery is completely safe to use. The materials used, like titanium nitride, are biocompatible and inert. This means they don\'t react with food or your body.',
+        source: 'XR Cutlery, "What is PVD coated flatware?" (2025)',
+        url: 'https://xrcutlery.com/what-is-pvd-coated-flatware'
       },
       {
-        quote: 'Gold flatware made with a modern PVD coating can last for more than 10 years, even with daily use and dishwashing. Traditional gold electroplating may show significant wear and fading in just 1-3 years.',
+        quote: 'Gold flatware made with a modern PVD coating can last for more than 10 years, even with daily use and dishwashing. Traditional gold electroplating is far less durable and may show significant wear and fading in just 1-3 years.',
         source: 'XR Cutlery, "Is gold-plated flatware safe?" (2025)',
         url: 'https://xrcutlery.com/is-gold-plated-flatware-safe'
       }
     ],
     statistics: [
       {
-        claim: 'PVD TiN coating achieves Vickers hardness of 2,000-2,500 HV — approximately four times harder than standard chrome electroplating.',
-        source: 'GPA Coatings, TiN coating data sheet; Zink Foodservice PVD specification',
+        claim: 'GPA Coatings reports a TiN coating hardness of around 2,400 HV (elsewhere on the same page it cites up to 2,000 HV for tool wear-protection coatings), which makes the coating extremely resistant to scratches and abrasion.',
+        source: 'GPA Coatings, Titanium nitride (TiN) coating data sheet',
         url: 'https://www.gpa-coatings.com/en/titanium-nitride-tin'
       },
       {
-        claim: 'The global cutlery market was valued at $14.6 billion in 2025, with stainless steel accounting for 54.2% of revenue share. Decorative-finish cutlery is a growing segment driven by hosting and gifting demand.',
-        source: 'DataIntelo, Cutlery Market Research Report 2025',
+        claim: 'The global cutlery market stood at $16.2 billion in 2025 and is forecast to reach $24.68 billion by 2035 (CAGR 4.3%); stainless steel accounts for 65.0% of value, knives are the largest product type at 38.0%, and Asia Pacific holds 37.0% of global value (last revision December 12, 2026).',
+        source: 'DataIntelo, Cutlery Market Report 2025–2035 (revised December 12, 2026)',
         url: 'https://dataintelo.com/report/cutlery-market'
       }
     ]
@@ -4498,28 +4498,28 @@ export const guideArticlesZh: GeoGuideArticle[] = [
       { href: '/zh/products/gold-carved-5-piece-set', label: '金色雕花五件套' },
       { href: '/zh/materials-care', label: '材质与护理' }
     ],
-    lastUpdated: '2026-10-01',
+    lastUpdated: '2026-12-24',
     expertQuotes: [
       {
-        quote: 'PVD 涂层餐具使用氮化钛（TiN），这是一种硬质陶瓷材料，具有生物兼容性和无毒性——100% 安全用于食品接触。涂层在分子层面结合，不同于电镀仅在表面沉积软金属层。',
-        source: 'GPA Coatings, TiN 涂层数据表',
-        url: 'https://www.gpa-coatings.com/en/titanium-nitride-tin'
+        quote: '是的，PVD 涂层餐具完全可以安全使用。所用材料如氮化钛具有生物兼容性且呈惰性，不会与食物或人体发生反应。',
+        source: 'XR Cutlery, "What is PVD coated flatware?"（2025）',
+        url: 'https://xrcutlery.com/what-is-pvd-coated-flatware'
       },
       {
-        quote: '采用现代 PVD 涂层的金色餐具即使日常使用和机洗也能使用 10 年以上。传统金电镀可能在 1-3 年内出现明显磨损和褪色。',
-        source: 'XR Cutlery, "金色电镀餐具安全吗？" (2025)',
+        quote: '采用现代 PVD 涂层的金色餐具即使日常使用和机洗也能使用 10 年以上。传统金电镀的耐用性差得多，可能在 1-3 年内就出现明显磨损和褪色。',
+        source: 'XR Cutlery, "Is gold-plated flatware safe?"（2025）',
         url: 'https://xrcutlery.com/is-gold-plated-flatware-safe'
       }
     ],
     statistics: [
       {
-        claim: 'PVD 氮化钛涂层维氏硬度可达 2,000-2,500 HV，约为标准铬电镀的 4 倍。',
-        source: 'GPA Coatings, TiN 涂层数据表; Zink Foodservice PVD 规格',
+        claim: 'GPA Coatings 的 TiN 涂层数据表给出约 2,400 HV 的硬度（同一页面另一处提到工具耐磨涂层为“高达 2,000 HV”），使其非常耐刮擦和磨损。',
+        source: 'GPA Coatings, 氮化钛（TiN）涂层数据表',
         url: 'https://www.gpa-coatings.com/en/titanium-nitride-tin'
       },
       {
-        claim: '2025 年全球餐具市场估值 146 亿美元，不锈钢占收入份额 54.2%。装饰性涂层餐具是增长中的细分市场，由聚餐和礼赠需求驱动。',
-        source: 'DataIntelo, 餐具市场研究报告 2025',
+        claim: '2025 年全球餐具市场为 162 亿美元，预计 2035 年达到 246.8 亿美元（年复合增长率 4.3%）；不锈钢占价值的 65.0%，刀具以 38.0% 为最大品类，亚太占全球价值的 37.0%（报告于 2026 年 12 月 12 日修订）。',
+        source: 'DataIntelo, 餐具市场报告 2025–2035（2026 年 12 月 12 日修订）',
         url: 'https://dataintelo.com/report/cutlery-market'
       }
     ]
