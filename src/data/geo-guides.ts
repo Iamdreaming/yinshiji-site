@@ -497,27 +497,32 @@ export const guideArticles: GeoGuideArticle[] = [
       { href: '/materials-care', label: 'Materials & Care' },
       { href: '/guide/best-flatware-everyday-use', label: 'Best Flatware for Everyday Use' }
     ],
-    lastUpdated: '2026-10-01',
+    lastUpdated: '2026-12-25',
     expertQuotes: [
       {
-        quote: 'In a realistic restaurant study, diners using heavier banquet-style cutlery liked the main course more, judged it as more artistic, and indicated a higher willingness to pay — on the order of roughly a 15% lift — than those using lighter canteen-style flatware, even though the food was identical.',
-        source: 'Piqueras-Fiszman & Spence, Flavour journal (Crossmodal Research Laboratory, Oxford University), 2013',
-        url: 'https://link.springer.com/article/10.1186/2044-7248-2-21'
+        quote: 'The results revealed that the weight and type of the cutlery exerted a significant impact on how artistically plated the main course was rated as being, how much the diners liked the food, and how much they would have been willing to pay for it.',
+        source: 'Michel, Velasco & Spence, "Cutlery matters: heavy cutlery enhances diners\' enjoyment of the food served in a realistic dining environment," Flavour 4, 26 (2015), Springer Nature',
+        url: 'https://link.springer.com/article/10.1186/s13411-015-0036-y'
       },
       {
-        quote: 'The properties of the cutlery can indeed affect people\'s taste perception of everyday foods, most likely when expectations regarding the cutlery or the food have been disconfirmed. Weight, size, shape, and colour of cutlery all influence how food is perceived.',
+        quote: 'Taken together, these results demonstrate that the properties of the cutlery can indeed affect people\'s taste perception of everyday foods, most likely when expectations regarding the cutlery or the food have been disconfirmed.',
         source: 'Harrar & Spence, "The taste of cutlery," Flavour 2, 21 (2013), Springer Nature',
         url: 'https://link.springer.com/article/10.1186/2044-7248-2-21'
       }
     ],
     statistics: [
       {
-        claim: 'Global stainless steel flatware market valued at USD 17.13 billion in 2025, projected to reach USD 29.43 billion by 2034 (CAGR 6.2%)',
-        source: 'The Insight Partners, "Stainless Steel Flatware Market Size, Trends & Demand by 2034"',
+        claim: 'Global stainless steel flatware market valued at USD 17.13 billion in 2025, projected to reach USD 29.43 billion by 2034 (CAGR 6.2%, 2026–2034)',
+        source: 'The Insight Partners, "Stainless Steel Flatware Market Size, Trends & Demand by 2034" (page updated March 4, 2026)',
         url: 'https://www.theinsightpartners.com/reports/stainless-steel-flatware-market'
       },
       {
-        claim: '18/10 stainless steel is the premium choice for flatware — the 10% nickel content provides more luster, better corrosion resistance, and greater resistance to bending than 18/8 or 18/0 grades',
+        claim: 'In a realistic dining-room study with 121 diners at the Sheraton Grand Hotel in Edinburgh, the same main course eaten with heavier banquet cutlery (84 g fork, 132 g knife) was rated more artistic (5.0 vs. 4.0), liked more (5.7 vs. 5.1), and drew a higher willingness to pay (£13.9 vs. £12.0) than with canteen cutlery (26 g fork, 38 g knife)',
+        source: 'Michel, Velasco & Spence, "Cutlery matters," Flavour 4, 26 (2015), Springer Nature',
+        url: 'https://link.springer.com/article/10.1186/s13411-015-0036-y'
+      },
+      {
+        claim: '18/10 stainless steel contains 18% chromium and 10% nickel — 2% more nickel than 18/8 — which makes it more durable and more resistant to bending and corrosion, with more luster and shine; the page calls it "the premium choice of flatware for fine dining establishments"',
         source: 'WebstaurantStore, "Types of Flatware: 18/10 vs. 18/0 Stainless Steel & More"',
         url: 'https://www.webstaurantstore.com/guide/585/different-types-of-flatware.html'
       }
@@ -4790,27 +4795,32 @@ export const guideArticlesZh: GeoGuideArticle[] = [
       { href: '/zh/materials-care', label: '材质与护理' },
       { href: '/zh/guide/cutlery-gifting-guide', label: '餐具作为礼物怎么选' },
     ],
-    lastUpdated: '2026-10-01',
+    lastUpdated: '2026-12-25',
     expertQuotes: [
       {
-        quote: '在一项餐厅实地研究中，使用较重的宴会风格餐具的食客对主菜评价更高，认为菜品更具艺术感，并表现出更高的支付意愿——在相同菜品条件下，比使用较轻餐具的食客提升约15%。',
-        source: 'Piqueras-Fiszman & Spence, Flavour 期刊（牛津大学跨模态研究实验室），2013',
-        url: 'https://link.springer.com/article/10.1186/2044-7248-2-21'
+        quote: '结果显示，餐具的重量与类型显著影响了主菜「摆盘艺术感」的评分、食客对食物的喜爱程度，以及他们愿意为该菜品支付的价格。',
+        source: 'Michel, Velasco & Spence, 《Cutlery matters》, Flavour 4, 26 (2015), Springer Nature',
+        url: 'https://link.springer.com/article/10.1186/s13411-015-0036-y'
       },
       {
-        quote: '餐具的属性确实能影响人们对日常食物的味觉感知——重量、大小、形状和颜色都会发挥作用，尤其当餐具或食物的预期被打破时效果最明显。',
+        quote: '这些结果表明，餐具的属性确实能影响人们对日常食物的味觉感知，尤其当人们对餐具或食物的预期被打破时。',
         source: 'Harrar & Spence, "The taste of cutlery", Flavour 2, 21 (2013), Springer Nature',
         url: 'https://link.springer.com/article/10.1186/2044-7248-2-21'
       }
     ],
     statistics: [
       {
-        claim: '全球不锈钢餐具市场规模2025年为171.3亿美元，预计2034年增至294.3亿美元（年复合增长率6.2%）',
-        source: 'The Insight Partners, "Stainless Steel Flatware Market Size, Trends & Demand by 2034"',
+        claim: '全球不锈钢餐具市场规模2025年为171.3亿美元，预计2034年增至294.3亿美元（2026–2034年复合增长率6.2%）',
+        source: 'The Insight Partners, "Stainless Steel Flatware Market Size, Trends & Demand by 2034"（页面更新于2026年3月4日）',
         url: 'https://www.theinsightpartners.com/reports/stainless-steel-flatware-market'
       },
       {
-        claim: '18/10不锈钢是高端餐具的首选材质——10%的镍含量使其比18/8或18/0具有更好的光泽、耐腐蚀性和抗弯折性',
+        claim: '在爱丁堡 Sheraton Grand 酒店一项 121 名食客的餐厅实地研究中，同一道主菜用较重的宴会餐具（叉 84 g、刀 132 g）时，被评为更具艺术感（5.0 vs. 4.0）、更受喜爱（5.7 vs. 5.1），支付意愿也更高（£13.9 vs. £12.0），对比食堂餐具（叉 26 g、刀 38 g）',
+        source: 'Michel, Velasco & Spence, 《Cutlery matters》, Flavour 4, 26 (2015), Springer Nature',
+        url: 'https://link.springer.com/article/10.1186/s13411-015-0036-y'
+      },
+      {
+        claim: '18/10 不锈钢含 18% 铬和 10% 镍——比 18/8 多 2% 镍——因此更耐用、更抗弯折和耐腐蚀，光泽也更亮；页面称其为「高级餐饮场所的首选餐具」',
         source: 'WebstaurantStore, "Types of Flatware: 18/10 vs. 18/0 Stainless Steel & More"',
         url: 'https://www.webstaurantstore.com/guide/585/different-types-of-flatware.html'
       }
